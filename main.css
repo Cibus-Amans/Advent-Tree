@@ -64,4 +64,32 @@ button:active {
     background: rgb(202, 202, 202);
 }
 
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
 
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 70px;
+    height: 70px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
+}
+
+.nameInput, #nameLabel, .messageInput, #messageLabel {
+    display: block;
+}
