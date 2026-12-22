@@ -52,6 +52,7 @@ function showGift(gift) {
  
     giftCount = giftCount + 1;
     count.textContent = "Gifts: " + giftCount;
+
 }
 
 notebook.on("child_added", function (snapshot) {
@@ -86,11 +87,11 @@ tree.addEventListener("click", function (event) {
     stopPlacing();
     writeBox.showModal();
 });
-
+console.log("Script loaded successfully.");
 form.addEventListener("submit", function (event) {
     event.preventDefault();
     const picture = form.querySelector("input[name='gift']:checked").value;
- 
+    console.log("Adding gift:", nameInput.value, messageInput.value, picture, tapX, tapY);
     notebook.push({
         name: nameInput.value.trim(),
         message: messageInput.value.trim(),
