@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Schoolbell&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #04add3;
+    color: rgb(215, 38, 38);
+    text-align: center;
+    font-family: 'Schoolbell', cursive;
+    font-size: min(18px);
+    padding: 16px;
+    min-height: 100vh;
+}
+
+#tree {
+    position: relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+ 
+#treeImg {
+    display: block;
+    width: 500px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
+
+button {
+    border-radius: 16px;
+    width: 30%;
+    height: 5vh;
+    font-family: 'Schoolbell', cursive;
+    font-size: min(15px);
+    margin: 8px;
+}
+
+button:active {
+    transform: scale(0.95);
+    background: rgb(202, 202, 202);
+}
+
+
